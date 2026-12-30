@@ -6,6 +6,8 @@
   <key>CFBundleExecutable</key><string>CamPreflight</string>
   <key>CFBundleName</key><string>CamPreflight</string>
   <key>CFBundleDisplayName</key><string>CamPreflight</string>
+  <key>CFBundleIconName</key><string>CamPreflight</string>
+  <key>CFBundleIconFile</key><string>CamPreflight</string>
   <key>CFBundleVersion</key><string>1</string>
   <key>CFBundleShortVersionString</key><string>0.1.0</string>
   <key>CFBundlePackageType</key><string>APPL</string>
