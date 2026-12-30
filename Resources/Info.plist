@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>io.github.christopherlawley.CamPreflight</string>
+  <key>CFBundleExecutable</key><string>CamPreflight</string>
+  <key>CFBundleName</key><string>CamPreflight</string>
+  <key>CFBundleDisplayName</key><string>CamPreflight</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleShortVersionString</key><string>0.1.0</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSCameraUsageDescription</key><string>Preview the camera you choose or check its resolution and frame timing for 12 seconds. No recording or audio.</string>
+</dict>
+</plist>
