@@ -1,3 +1,5 @@
+<img src="Docs/AppIcon.png" width="128" height="128" alt="CamPreflight app icon">
+
 # CamPreflight
 
 Check an external camera from the macOS menu bar before a call or a shoot. Preview the framing, then compare the mode you requested with the size and frame rate your Mac actually received.
