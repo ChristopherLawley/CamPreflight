@@ -18,6 +18,10 @@ swift test --scratch-path "$PREFLIGHT_SCRATCH" || test_status=$?
 ./script/build_and_run.sh --build-only
 bundle="$PREFLIGHT_DIST/CamPreflight.app"
 cmp Resources/Info.plist "$bundle/Contents/Info.plist"
+for key in CFBundleIconName CFBundleIconFile; do
+    test "$(plutil -extract "$key" raw "$bundle/Contents/Info.plist")" = \
+         "$(plutil -extract "$key" raw "$PREFLIGHT_SCRATCH/icon-info.plist")"
+done
 codesign --verify --strict --deep "$bundle"
 codesign --display --entitlements - --xml "$bundle" > "$scratch/actual.plist"
 plutil -convert xml1 -o "$scratch/expected.plist" Resources/Local.entitlements

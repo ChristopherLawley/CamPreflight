@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- CamPreflight now uses the Scout app icon. The menu-bar camera and ON indicators are unchanged.
+
 ## 0.1.0 · 2026-12-30
 
 Initial source release of CamPreflight for macOS.
